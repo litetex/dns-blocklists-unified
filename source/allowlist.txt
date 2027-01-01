@@ -1,3 +1,4 @@
 ^\.com$
 ^\*\.\.com$
 ^t\.co$
+^files\.catbox\.moe$
